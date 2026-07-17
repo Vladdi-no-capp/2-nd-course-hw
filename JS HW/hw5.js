@@ -30,6 +30,17 @@ function simpleArithmeticGame() {
     }
 }
 
+function reverseTextGame() {
+    const text = prompt('Введите текст, который нужно перевернуть');
+
+    if (text === null) {
+        return;
+    }
+
+    const reversedText = Array.from(text).reverse().join('');
+    alert(`Перевернутый текст: ${reversedText}`);
+}
+
 // Задание 1
 const task1Array = [1, 5, 4, 10, 0, 3];
 
