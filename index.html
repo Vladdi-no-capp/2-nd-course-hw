@@ -1,274 +1,193 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Коллекция из шести простых мини-игр.">
     <title>Мини-игры</title>
-    <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
-      rel="stylesheet"
-    >
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
   </head>
   <body>
     <header class="header">
-      <div class="header__decor header__decor--star header__decor--star-top">
-        <img src="img/Star 2.svg" alt="Звезда">
-      </div>
-      <div class="header__decor header__decor--star header__decor--star-left">
-        <img src="img/Star 3.svg" alt="Звезда">
-      </div>
-      <div class="header__decor header__decor--star header__decor--star-right">
-        <img src="img/Star 4.svg" alt="Звезда">
-      </div>
-      <div class="header__decor header__decor--star header__decor--star-small">
-        <img src="img/Star 5.svg" alt="Звезда">
-      </div>
-      <div class="header__decor header__decor--star header__decor--star-group">
-        <img src="img/Group 1597880565.svg" alt="Группа звезд">
-      </div>
-      <div class="header__decor header__decor--star header__decor--star-group-mobile">
-        <img src="img/Vector (3).svg" alt="Группа звезд">
-      </div>
+      <img class="header__star header__star--one" src="img/Star 2.svg" alt="">
+      <img class="header__star header__star--two" src="img/Star 3.svg" alt="">
+      <img class="header__star header__star--three" src="img/Star 5.svg" alt="">
+      <img class="header__star header__star--four" src="img/Star 4.svg" alt="">
+      <img class="header__figure header__figure--desktop" src="img/Group 1597880565.svg" alt="">
+      <img class="header__figure header__figure--mobile" src="img/Vector (3).svg" alt="">
 
-      <section class="hero page">
-        <div class="hero__wrapper">
+      <div class="hero page">
+        <div class="hero__content">
           <h1 class="hero__title">Добро пожаловать на мой сайт мини-игр</h1>
-          <p class="hero__subtitle">
-            Тебе предстоит пройти несколько увлекательных игр. Если готов,
-            нажимай <span class="hero__subtitle--text">«Поехали!»</span> и
-            <span class="hero__subtitle--text">приступай.</span>
+          <p class="hero__text">
+            Тебе предстоит пройти несколько увлекательных игр. Если готов, нажимай
+            <strong>«Поехали!»</strong> и <strong>приступай.</strong>
           </p>
-
-          <a class="hero__button" href="#games">Поехали!</a>
+          <a class="button hero__button" href="#games">Поехали!</a>
         </div>
-      </section>
+      </div>
 
-      <div class="header__words">
-        <div class="page header__words-track">
-          <p>ВИКТОРИНА</p>
-          <p>УГАДАЙ ЧИСЛО</p>
-          <p>ПЕРЕВЕРНИ ТЕКСТ</p>
-          <p>ПРОСТАЯ АРИФМЕТИКА</p>
-          <p aria-hidden="true">ВИКТОРИНА</p>
-          <p aria-hidden="true">УГАДАЙ ЧИСЛО</p>
-          <p aria-hidden="true">ПЕРЕВЕРНИ ТЕКСТ</p>
-          <p aria-hidden="true">ПРОСТАЯ АРИФМЕТИКА</p>
+      <div class="ticker" aria-label="Список игр">
+        <div class="ticker__track">
+          <div class="ticker__group">
+            <span class="ticker__item">Викторина</span>
+            <span class="ticker__item">Угадай число</span>
+            <span class="ticker__item">Переверни текст</span>
+            <span class="ticker__item">Простая арифметика</span>
+          </div>
+          <div class="ticker__group" aria-hidden="true">
+            <span class="ticker__item">Викторина</span>
+            <span class="ticker__item">Угадай число</span>
+            <span class="ticker__item">Переверни текст</span>
+            <span class="ticker__item">Простая арифметика</span>
+          </div>
         </div>
       </div>
     </header>
 
-    <section class="categories" id="categories">
+    <main>
+      <section class="about" id="about" aria-labelledby="about-title">
+        <img class="about__decor about__decor--large" src="img/Star 1.svg" alt="">
+        <img class="about__decor about__decor--small" src="img/Star 11.svg" alt="">
+        <img class="about__decor about__decor--medium" src="img/Star 12.svg" alt="">
 
-      <div class="categories__decor categories__decor--top-big">
-        <img src="img/Star 1.svg" alt="Звезда">
-      </div>
-      
-      <div class="categories__decor categories__decor--top-left">
-        <img src="img/Star 11.svg" alt="Звезда">
-      </div>
-      <div class="categories__decor categories__decor--bottom-left">
-        <img src="img/Star 12.svg" alt="Группа звезд">
-      </div>
+        <div class="page">
+          <div class="about__intro">
+            <h2 class="section-title" id="about-title">Об играх</h2>
+            <p class="about__text">
+              В моей коллекции представлено 6 игр на разные темы. Игры несложные —
+              в них может поиграть каждый. Все игры доступны для пользования.
+            </p>
+          </div>
 
-      <div class="page categories__wrapper">
-        <h2 class="categories__title">Об играх</h2>
-        <h3 class="categories__subtitle">
-          В моей коллекции представлено 6 игр на разные темы. Игры несложные,
-          в них может поиграть каждый. Все игры доступны для пользования.
-        </h3>
-      </div>
+          <div class="about__grid">
+            <div class="about__column">
+              <a class="about-card about-card--short" href="#game-1">
+                <img class="about-card__image" src="img/Обложка карточки.png" alt="Иллюстрация игры «Угадай число»">
+                <div class="about-card__body">
+                  <span class="about-card__label">Игра № 1</span>
+                  <h3 class="about-card__title">Угадай число</h3>
+                </div>
+              </a>
+              <a class="about-card about-card--tall" href="#game-4">
+                <img class="about-card__image" src="img/Обложка карточки3.png" alt="Иллюстрация игры «Камень, ножницы, бумага»">
+                <div class="about-card__body">
+                  <span class="about-card__label">Игра № 4</span>
+                  <h3 class="about-card__title">Камень, ножницы, бумага</h3>
+                </div>
+              </a>
+            </div>
 
-      <div class="page categories__grid">
-        <div class="categories__column">
-          <a class="categories__card-link" href="#game1"> 
-          <article class="categories__card categories__card--small">
-            <div class="categories__preview">
-              <img src="img/Обложка карточки.png" alt="Угадай число">
+            <div class="about__column">
+              <a class="about-card about-card--tall" href="#game-2">
+                <img class="about-card__image" src="img/Обложка карточки1.png" alt="Иллюстрация игры «Простая арифметика»">
+                <div class="about-card__body">
+                  <span class="about-card__label">Игра № 2</span>
+                  <h3 class="about-card__title">Простая арифметика</h3>
+                </div>
+              </a>
+              <a class="about-card about-card--short" href="#game-5">
+                <img class="about-card__image" src="img/Обложка карточки4.png" alt="Иллюстрация игры «Простая викторина»">
+                <div class="about-card__body">
+                  <span class="about-card__label">Игра № 5</span>
+                  <h3 class="about-card__title">Простая викторина</h3>
+                </div>
+              </a>
             </div>
-            <div class="categories__content">
-              <span class="categories__tag">Игра №1</span>
-              <h3 class="categories__card-title">Угадай число</h3>
+
+            <div class="about__column">
+              <a class="about-card about-card--short" href="#game-3">
+                <img class="about-card__image" src="img/Обложка карточки2.png" alt="Иллюстрация игры «Переверни текст»">
+                <div class="about-card__body">
+                  <span class="about-card__label">Игра № 3</span>
+                  <h3 class="about-card__title">Переверни текст</h3>
+                </div>
+              </a>
+              <a class="about-card about-card--tall" href="#game-6">
+                <img class="about-card__image" src="img/Обложка карточки5.png" alt="Иллюстрация игры «Генератор случайных цветов»">
+                <div class="about-card__body">
+                  <span class="about-card__label">Игра № 6</span>
+                  <h3 class="about-card__title">Генератор случайных цветов</h3>
+                </div>
+              </a>
             </div>
-          </article>
-          </a>
-          <a class="categories__card-link" href="#game5">
-          <article class="categories__card categories__card--big">
-            <div class="categories__preview">
-              <img src="img/Обложка карточки3.png" alt="Камень, ножницы, бумага">
-            </div>
-            <div class="categories__content">
-              <span class="categories__tag">Игра №4</span>
-              <h3 class="categories__card-title">Камень, ножницы, бумага</h3>
-            </div>
-          </article>
-          </a>
+          </div>
         </div>
+      </section>
 
-        <div class="categories__column">
-          <a class="categories__card-link" href="#game2">
-          <article class="categories__card categories__card--big">
-            <div class="categories__preview">
-              <img src="img/Обложка карточки1.png" alt="Простая арифметика">
-            </div>
-            <div class="categories__content">
-              <span class="categories__tag">Игра №2</span>
-              <h3 class="categories__card-title">Простая арифметика</h3>
-            </div>
-          </article>
-          </a>
-          <a class="categories__card-link" href="#game4">
-          <article class="categories__card categories__card--small">
-            <div class="categories__preview">
-              <img src="img/Обложка карточки4.png" alt="Простая викторина">
-            </div>
-            <div class="categories__content">
-              <span class="categories__tag">Игра №5</span>
-              <h3 class="categories__card-title">Простая викторина</h3>
-            </div>
-          </article>
-          </a>
+      <section class="games" id="games" aria-labelledby="games-title">
+        <img class="games__decor games__decor--top-large" src="img/Star 6.svg" alt="">
+        <img class="games__decor games__decor--top-small" src="img/Star 7.svg" alt="">
+        <img class="games__decor games__decor--bottom-large" src="img/Star 8.svg" alt="">
+        <img class="games__decor games__decor--bottom-small" src="img/Star 10.svg" alt="">
+
+        <div class="page games__inner">
+          <h2 class="section-title games__title" id="games-title">Мини-игры</h2>
+          <div class="games__list">
+            <article class="game-card game-card--reverse" id="game-1">
+              <img class="game-card__image" src="img/Обложка карточки.png" alt="Иллюстрация игры «Угадай число»">
+              <div class="game-card__body">
+                <h3 class="game-card__title">Угадай число</h3>
+                <p class="game-card__text">Попробуй угадать случайное число от 1 до 100.</p>
+                <button class="button game-card__button" type="button" data-game="guess-number">Играть</button>
+              </div>
+            </article>
+
+            <article class="game-card" id="game-2">
+              <img class="game-card__image" src="img/Обложка карточки1.png" alt="Иллюстрация игры «Простая арифметика»">
+              <div class="game-card__body">
+                <h3 class="game-card__title">Простая арифметика</h3>
+                <p class="game-card__text">Попробуй решить простые арифметические задачи.</p>
+                <button class="button game-card__button" type="button" data-game="arithmetic">Играть</button>
+              </div>
+            </article>
+
+            <article class="game-card game-card--reverse" id="game-3">
+              <img class="game-card__image" src="img/Обложка карточки2.png" alt="Иллюстрация игры «Переверни текст»">
+              <div class="game-card__body">
+                <h3 class="game-card__title">Переверни текст</h3>
+                <p class="game-card__text">Попробуй ввести текст, который будет перевёрнут.</p>
+                <button class="button game-card__button" type="button" data-game="reverse-text">Играть</button>
+              </div>
+            </article>
+
+            <article class="game-card" id="game-4">
+              <img class="game-card__image" src="img/Обложка карточки3.png" alt="Иллюстрация игры «Камень, ножницы, бумага»">
+              <div class="game-card__body">
+                <h3 class="game-card__title">Камень, ножницы, бумага</h3>
+                <p class="game-card__text">Сыграй в популярную игру против компьютера.</p>
+                <button class="button game-card__button" type="button" data-game="rock-paper-scissors">Играть</button>
+              </div>
+            </article>
+
+            <article class="game-card game-card--reverse" id="game-5">
+              <img class="game-card__image" src="img/Обложка карточки4.png" alt="Иллюстрация игры «Простая викторина»">
+              <div class="game-card__body">
+                <h3 class="game-card__title">Простая викторина</h3>
+                <p class="game-card__text">Отвечай на вопросы викторины с вариантами ответов.</p>
+                <button class="button game-card__button" type="button" data-game="quiz">Играть</button>
+              </div>
+            </article>
+
+            <article class="game-card" id="game-6">
+              <img class="game-card__image" src="img/Обложка карточки5.png" alt="Иллюстрация игры «Генератор случайных цветов»">
+              <div class="game-card__body">
+                <h3 class="game-card__title">Генератор случайных цветов</h3>
+                <p class="game-card__text">Игра, в которой фон страницы меняется на случайный цвет.</p>
+                <button class="button game-card__button" type="button" data-game="random-color">Играть</button>
+              </div>
+            </article>
+          </div>
         </div>
-
-        <div class="categories__column">
-          <a class="categories__card-link" href="#game3">
-          <article class="categories__card categories__card--small">
-            <div class="categories__preview">
-              <img src="img/Обложка карточки2.png" alt="Переверни текст">
-            </div>
-            <div class="categories__content">
-              <span class="categories__tag">Игра №3</span>
-              <h3 class="categories__card-title">Переверни текст</h3>
-            </div>
-          </article>
-          </a>
-          <a class="categories__card-link" href="#game6">
-          <article class="categories__card categories__card--big">
-            <div class="categories__preview">
-              <img src="img/Обложка карточки5.png" alt="Генератор случайных цветов">
-            </div>
-            <div class="categories__content">
-              <span class="categories__tag">Игра №6</span>
-              <h3 class="categories__card-title">Генератор случайных цветов</h3>
-            </div>
-          </article>
-          </a>
-        </div>
-      </div>
-    </section>
-    
-    
-    <section class="games" id="games">
-
-      <div class="games__decor games__decor--left-top">
-        <img src="img/Star 6.svg" alt="Звезда">
-      </div>
-      <div class="games__decor games__decor--right-top">
-        <img src="img/Star 7.svg" alt="Звезда">
-      </div>
-      <div class="games__decor games__decor--left-bottom">
-        <img src="img/Star 8.svg" alt="Звезда">
-      </div>
-      <div class="games__decor games__decor--right-bottom">
-        <img src="img/Star 10.svg" alt="Группа звезд">
-
-      </div>
-
-      <div class="games__title-wrapper page">
-        <h2 class="games__title--text">Мини-игры</h2>
-      </div>
-
-      <div class="games__box page">
-
-          <article class="games__card games__card--right" id="game1">
-            <div class="games__preview">
-              <img src="img/Обложка карточки.png" alt="Угадай число">
-            </div>
-         <div class="games__content">
-              <div class="games__action">  
-                <h2 class="games__content--title">Угадай число</h2>
-                <h3 class="games__content--subtitle">Попробуй угадать случайное число от 1 до 100.</h3>
-                <button class="games__button" type="button" onclick="guessNumberGame()">Играть</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="games__card" id="game2">
-            <div class="games__preview">
-              <img src="img/Обложка карточки1.png" alt="Простая арифметика">
-            </div>
-            <div class="games__content">
-              <div class="games__action">  
-                <h2 class="games__content--title">Простая арифметика</h2>
-                <h3 class="games__content--subtitle">Попробуй решить простые арифметические задачи.</h3>
-                <button class="games__button" type="button" onclick="simpleArithmeticGame()">Играть</button>
-              </div>
-            </div>
-          </article>
-      
-          <article class="games__card games__card--right" id="game3">
-            <div class="games__preview">
-              <img src="img/Обложка карточки2.png" alt="Простая арифметика">
-            </div>
-           <div class="games__content">
-              <div class="games__action">  
-                <h2 class="games__content--title">Переверни текст</h2>
-                <h3 class="games__content--subtitle">Попробуй ввести текст, который будет перевернут.</h3>
-                <button class="games__button" type="button" onclick="reverseTextGame()">Играть</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="games__card" id="game4">
-            <div class="games__preview">
-              <img src="img/Обложка карточки4.png" alt="Викторина">
-            </div>
-            <div class="games__content">
-              <div class="games__action">  
-                <h2 class="games__content--title"> Простая викторина</h2>
-                <h3 class="games__content--subtitle">Отвечай на вопросы викторины с вариантами ответов.</h3>
-                <a class="games__button" href="JS HW/hw5.html">Играть</a>
-              </div>
-            </div>
-          </article>
-        
-
-        
-          <article class="games__card games__card--right" id="game5">
-            <div class="games__preview">
-              <img src="img/Обложка карточки2.png" alt="Простая арифметика">
-            </div>
-           <div class="games__content">
-              <div class="games__action">  
-                <h2 class="games__content--title">Камень, ножницы, бумага</h2>
-                <h3 class="games__content--subtitle">Сыграй в популярную игру против компьютера.</h3>
-                <button class="games__button" type="button" onclick="rockPaperScissorsGame()">Играть</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="games__card" id="game6">
-            <div class="games__preview">
-              <img src="img/Обложка карточки5.png" alt="Генератор случайных цветов">
-            </div>
-            <div class="games__content">
-              <div class="games__action">  
-                <h2 class="games__content--title">Генератор случайных цветов</h2>
-                <h3 class="games__content--subtitle">Игра, в которой при клике на кнопку фон страницы меняется на случайный.</h3>
-                <button class="games__button" type="button">Играть</button>
-              </div>
-            </div>
-          </article>
-        </div>
-    </section>
+      </section>
+    </main>
 
     <footer class="footer">
       <p class="footer__text">Все права защищены.</p>
     </footer>
-    <script src="JS HW/hw4.js"></script>
-    <script src="JS HW/hw5.js"></script>
-    <script src="JS HW/hw7.js"></script>
+    <script src="script.js"></script>
   </body>
 </html>
