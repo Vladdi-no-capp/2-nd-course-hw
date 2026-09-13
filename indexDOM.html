@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- задание 1 -->
+    <H1 class="heading">Заголовок</H1>
+    <button class="button">Пук</button>
+
+    <!-- задание 2 -->
+    <p class="secondTask"> lorem ipsum dolor sit amet consectetur 
+        <button class="second-button">супер кнопка</button>
+    </p>
+
+    <!-- Задание 3 -->
+    <h1 class="thirdTask">Задание 3...</h1>
+    <button class="third-button">Изменить текст</button>
+
+    <p></p>
+
+    <!-- Задание 4 -->
+    <div class="discription">lorem3</div>
+    <div class="discription">em</div>
+    <div class="discription">ipsum</div>
+
+    <!-- Задание 5 -->
+
+    <p class="discription1">Задание 5...</p>
+    <p class="random__discription">Задание 5...</p>
+    <p class="discription1">Задание 5...</p>
+
+    <!-- Задание 6 -->
+    
+    <button class="button__add">Добавить элемент</button>
+
+    
+    <!-- Задание 7 -->
+     
+    <p class="description2"> Задание7...</p>
+    <p class="random__description2"> Задание7...</p>
+    <p class="description2"> Задание7...</p>
+    <button class="button__Del">Удалить элемент</button>
+    
+
+    <script>
+
+        // task1
+        const button = document.querySelector('.button');
+        const heading = document.querySelector('.heading');
+
+        button.addEventListener('click', () => {
+            if (heading.isConnected) {
+                heading.remove();
+            } else {
+                button.before(heading);
+            }
+        });
+
+        // task2
+        const secondTask = document.querySelector('.secondTask');
+        const secondButton = document.querySelector('.second-button');
+
+        secondButton.addEventListener('click', () => {
+            if (secondTask.style.color === 'black') {
+                secondTask.style.color = 'red';
+            } else {
+                secondTask.style.color = 'black';
+            }
+        });
+
+        // task3
+        const thirdTask = document.querySelector('.thirdTask');
+        const thirdButton = document.querySelector('.third-button');
+
+        thirdButton.addEventListener('click', () => {
+            if (thirdTask.textContent === 'Задание 3...') {
+                thirdTask.textContent = 'Привет мир!';
+            } else {
+                thirdTask.textContent = 'Задание 3...';
+            }
+            
+        });
+
+        // task4
+        const discriptions = document.querySelectorAll('.discription');
+
+        discriptions.forEach((discription) => {
+            discription.textContent = 'Джаваскрипт - это круто!';
+        });
+
+        // task5
+        const discription1 = document.querySelectorAll('.discription1');
+        discription1.forEach((discription) => {
+            discription.textContent = 'тоже новый текст!';
+        });
+
+        // task6
+        const buttonAdd = document.querySelector('.button__add');
+        buttonAdd.addEventListener('click', () => {
+            const newElement = document.createElement('p');
+            newElement.textContent = 'Новый абзац';
+            document.body.appendChild(newElement);
+        });
+
+        // task7
+        const discription2 = document.querySelector('.description2');
+        const buttonDel = document.querySelector('.button__Del')
+        
+        buttonDel.addEventListener('click',() => {
+            discription2.remove()
+        });
+    </script>
+</body>
+
+</html>
